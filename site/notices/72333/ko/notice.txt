@@ -1,0 +1,67 @@
+제목:
+SolarWinds 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "SolarWinds 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o SolarWinds社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[11]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o SolarWinds Serv-U에서 발생하는 Improper Access Control 취약점(CVE-2026-82322) [1][12]
+o SolarWinds Serv-U에서 발생하는 Execution with Unnecessary Privileges 취약점(CVE-2026-123172) [2][13]
+o SolarWinds Serv-U에서 발생하는 Path Traversal: '.../...//' 취약점(CVE-2026-123167) [3][14]
+o SolarWinds Serv-U에서 발생하는 Type Confusion 취약점(CVE-2026-82321) [4][15]
+o SolarWinds Serv-U에서 발생하는 Type Confusion 취약점(CVE-2026-82320) [5][16]
+o SolarWinds Serv-U에서 발생하는 Time-of-check Time-of-use (TOCTOU) Race Condition 취약점(CVE-2026-82316) [6][17]
+o SolarWinds Serv-U에서 발생하는 Time-of-check Time-of-use (TOCTOU) Race Condition 취약점(CVE-2026-82315) [7][18]
+o SolarWinds Serv-U에서 발생하는 Time-of-check Time-of-use (TOCTOU) Race Condition 취약점(CVE-2026-82319) [8][19]
+o SolarWinds Serv-U에서 발생하는 Improper Input Validation 취약점(CVE-2026-123168) [9][20]
+o SolarWinds Serv-U에서 발생하는 Missing Authorization 취약점(CVE-2026-82313) [10][21]
+o SolarWinds Serv-U에서 발생하는 OS Command Injection 취약점(CVE-2026-123166) [11][22]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-82322 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-123172 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-123167 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82321 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82320 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82316 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82315 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82319 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-123168 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-82313 / Serv-U / 2026.3 이하 / 2026.4 이상
+CVE-2026-123166 / Serv-U / 2026.3 이하 / 2026.4 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[11]
+
+□ 참고사이트
+[1] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82322
+[2] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-123172
+[3] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-123167
+[4] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82321
+[5] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82320
+[6] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82316
+[7] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82315
+[8] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82319
+[9] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-123168
+[10] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82313
+[11] https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-123166
+[12] https://nvd.nist.gov/vuln/detail/CVE-2026-82322
+[13] https://nvd.nist.gov/vuln/detail/CVE-2026-123172
+[14] https://nvd.nist.gov/vuln/detail/CVE-2026-123167
+[15] https://nvd.nist.gov/vuln/detail/CVE-2026-82321
+[16] https://nvd.nist.gov/vuln/detail/CVE-2026-82320
+[17] https://nvd.nist.gov/vuln/detail/CVE-2026-82316
+[18] https://nvd.nist.gov/vuln/detail/CVE-2026-82315
+[19] https://nvd.nist.gov/vuln/detail/CVE-2026-82319
+[20] https://nvd.nist.gov/vuln/detail/CVE-2026-123168
+[21] https://nvd.nist.gov/vuln/detail/CVE-2026-82313
+[22] https://nvd.nist.gov/vuln/detail/CVE-2026-123166
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
