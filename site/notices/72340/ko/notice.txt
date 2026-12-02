@@ -1,0 +1,88 @@
+제목:
+OpenSSL 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "OpenSSL 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o OpenSSL 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[4]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o OpenSSL에서 발생하는 NULL Pointer Dereference 취약점(CVE-2026-84786) [1][5]
+o OpenSSL에서 발생하는 Missing Cryptographic Step 취약점(CVE-2026-88823) [2][6]
+o OpenSSL에서 발생하는 Use After Free 취약점(CVE-2026-95691) [2][7]
+o OpenSSL에서 발생하는 Out-of-bounds Read 취약점(CVE-2026-95692) [2][8]
+o OpenSSL에서 발생하는 Use After Free 취약점(CVE-2026-107493) [3][9]
+o OpenSSL에서 발생하는 Allocation of Resources Without Limits or Throttling 취약점(CVE-2026-107494) [1][10]
+o OpenSSL에서 발생하는 Infinite Loop 취약점(CVE-2026-107496) [2][11]
+o OpenSSL에서 발생하는 Out-of-bounds Write 취약점(CVE-2026-120667) [4][12]
+o OpenSSL에서 발생하는 Uncontrolled Resource Consumption 취약점(CVE-2026-121482) [1][13]
+o OpenSSL에서 발생하는 Allocation of Resources Without Limits or Throttling 취약점(CVE-2026-123780) [4][14]
+o OpenSSL에서 발생하는 Missing Release of Memory after Effective Lifetime 취약점(CVE-2026-124709) [3][15]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-84786 / OpenSSL / 1.1.1 이상 1.1.1zk 미만 / 1.1.1zk 이상
+CVE-2026-84786 / OpenSSL / 3.0.0 이상 3.0.24 미만 / 3.0.24 이상
+CVE-2026-84786 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-84786 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-84786 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-88823 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-88823 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-88823 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-95691 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-95691 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-95691 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-95692 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-95692 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-95692 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-107493 / OpenSSL / 1.0.2 이상 1.0.2zt 미만 / 1.0.2zt 이상
+CVE-2026-107493 / OpenSSL / 1.1.1 이상 1.1.1zk 미만 / 1.1.1zk 이상
+CVE-2026-107493 / OpenSSL / 3.0.0 이상 3.0.24 미만 / 3.0.24 이상
+CVE-2026-107493 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-107493 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-107493 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-107494 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-107494 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-107494 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-107496 / OpenSSL / 1.0.2 이상 1.0.2zt 미만 / 1.0.2zt 이상
+CVE-2026-107496 / OpenSSL / 1.1.1 이상 1.1.1zk 미만 / 1.1.1zk 이상
+CVE-2026-107496 / OpenSSL / 3.0.0 이상 3.0.24 미만 / 3.0.24 이상
+CVE-2026-107496 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-107496 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-107496 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-120667 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-120667 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-121482 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-121482 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-121482 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-123780 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-123780 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+CVE-2026-124709 / OpenSSL / 3.5.0 이상 3.5.10 미만 / 3.5.10 이상
+CVE-2026-124709 / OpenSSL / 4.0.0 이상 4.0.4 미만 / 4.0.4 이상
+CVE-2026-124709 / OpenSSL / 4.1.0 이상 4.1.1 미만 / 4.1.1 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[4]
+
+□ 참고사이트
+[1] https://openssl-library.org/news/secadv/20261124.txt
+[2] https://openssl-library.org/news/secadv/20261110.txt
+[3] https://openssl-library.org/news/secadv/20261117.txt
+[4] https://openssl-library.org/news/secadv/20261201.txt
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-84786
+[6] https://nvd.nist.gov/vuln/detail/CVE-2026-88823
+[7] https://nvd.nist.gov/vuln/detail/CVE-2026-95691
+[8] https://nvd.nist.gov/vuln/detail/CVE-2026-95692
+[9] https://nvd.nist.gov/vuln/detail/CVE-2026-107493
+[10] https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+[11] https://nvd.nist.gov/vuln/detail/CVE-2026-107496
+[12] https://nvd.nist.gov/vuln/detail/CVE-2026-120667
+[13] https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+[14] https://nvd.nist.gov/vuln/detail/CVE-2026-123780
+[15] https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터

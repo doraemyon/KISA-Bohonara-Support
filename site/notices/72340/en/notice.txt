@@ -1,0 +1,88 @@
+Title:
+OpenSSL Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "OpenSSL Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o The OpenSSL Foundation has released a security update to address vulnerabilities in its products. [1]~[4]
+o Users running an affected version are advised to update to the latest version according to the workaround.
+
+□ Description
+o NULL Pointer Dereference Vulnerability in OpenSSL (CVE-2026-84786) [1][5]
+o Missing Cryptographic Step vulnerability in OpenSSL (CVE-2026-88823) [2][6]
+o Use-After-Free Vulnerability in OpenSSL (CVE-2026-95691) [2][7]
+o Out-of-bounds Read Vulnerability in OpenSSL (CVE-2026-95692) [2][8]
+o Use-After-Free Vulnerability in OpenSSL (CVE-2026-107493) [3][9]
+o Allocation of Resources Without Limits or Throttling vulnerability in OpenSSL (CVE-2026-107494) [1][10]
+o Infinite Loop Vulnerability in OpenSSL (CVE-2026-107496) [2][11]
+o Out-of-Bounds Write Vulnerability in OpenSSL (CVE-2026-120667) [4][12]
+o Uncontrolled Resource Consumption Vulnerability in OpenSSL (CVE-2026-121482) [1][13]
+o Allocation of Resources Without Limits or Throttling vulnerability in OpenSSL (CVE-2026-123780) [4][14]
+o Missing Release of Memory after Effective Lifetime vulnerability in OpenSSL (CVE-2026-124709) [3][15]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-84786 / OpenSSL / 1.1.1 or later and below 1.1.1zk / 1.1.1zk or later
+CVE-2026-84786 / OpenSSL / 3.0.0 or later and below 3.0.24 / 3.0.24 or later
+CVE-2026-84786 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-84786 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-84786 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-88823 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-88823 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-88823 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-95691 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-95691 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-95691 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-95692 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-95692 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-95692 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-107493 / OpenSSL / 1.0.2 or later and below 1.0.2zt / 1.0.2zt or later
+CVE-2026-107493 / OpenSSL / 1.1.1 or later and below 1.1.1zk / 1.1.1zk or later
+CVE-2026-107493 / OpenSSL / 3.0.0 or later and below 3.0.24 / 3.0.24 or later
+CVE-2026-107493 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-107493 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-107493 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-107494 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-107494 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-107494 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-107496 / OpenSSL / 1.0.2 or later and below 1.0.2zt / 1.0.2zt or later
+CVE-2026-107496 / OpenSSL / 1.1.1 or later and below 1.1.1zk / 1.1.1zk or later
+CVE-2026-107496 / OpenSSL / 3.0.0 or later and below 3.0.24 / 3.0.24 or later
+CVE-2026-107496 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-107496 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-107496 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-120667 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-120667 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-121482 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-121482 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-121482 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-123780 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-123780 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+CVE-2026-124709 / OpenSSL / 3.5.0 or later and below 3.5.10 / 3.5.10 or later
+CVE-2026-124709 / OpenSSL / 4.0.0 or later and below 4.0.4 / 4.0.4 or later
+CVE-2026-124709 / OpenSSL / 4.1.0 or later and below 4.1.1 / 4.1.1 or later
+※ Perform updates by referring to the sites listed below. [1]~[4]
+
+□ Reference sites
+[1] https://openssl-library.org/news/secadv/20261124.txt
+[2] https://openssl-library.org/news/secadv/20261110.txt
+[3] https://openssl-library.org/news/secadv/20261117.txt
+[4] https://openssl-library.org/news/secadv/20261201.txt
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-84786
+[6] https://nvd.nist.gov/vuln/detail/CVE-2026-88823
+[7] https://nvd.nist.gov/vuln/detail/CVE-2026-95691
+[8] https://nvd.nist.gov/vuln/detail/CVE-2026-95692
+[9] https://nvd.nist.gov/vuln/detail/CVE-2026-107493
+[10] https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+[11] https://nvd.nist.gov/vuln/detail/CVE-2026-107496
+[12] https://nvd.nist.gov/vuln/detail/CVE-2026-120667
+[13] https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+[14] https://nvd.nist.gov/vuln/detail/CVE-2026-123780
+[15] https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber Complaint Center: 118 (no area code needed)
+
+□ Prepared by: Vulnerability Management Center, Digital Threat Response Headquarters

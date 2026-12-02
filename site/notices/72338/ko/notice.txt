@@ -1,0 +1,78 @@
+제목:
+Linux 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "Linux 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o 리눅스 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[6]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o Linux 커널에서 발생하는 Out-of-bounds Read 취약점(CVE-2026-53360) [1][7]
+o Linux 커널에서 발생하는 Expired Pointer Dereference 취약점(CVE-2026-74580) [2][8]
+o Linux 커널에서 발생하는 Out-of-bounds Read 취약점(CVE-2026-89633) [3][9]
+o Linux 커널에서 발생하는 Out-of-bounds Write 취약점(CVE-2026-98232) [4][10]
+o Linux 커널에서 발생하는 Out-of-bounds Write 취약점(CVE-2026-99083) [5][11]
+o Linux 커널에서 발생하는 Improper Input Validation 취약점(CVE-2026-99999) [6][12]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-53360 / Linux Kernel / 6.10 이상 6.12.93 미만 / 6.12.93 이상
+CVE-2026-53360 / Linux Kernel / 6.18 이상 6.18.35 미만 / 6.18.35 이상
+CVE-2026-53360 / Linux Kernel / 7.0 이상 7.0.12 미만 / 7.0.12 이상
+CVE-2026-53360 / Linux Kernel / 7.1 미만 / 7.1 이상
+CVE-2026-74580 / Linux Kernel / 4.11 이상 5.10.265 미만 / 5.10.265 이상
+CVE-2026-74580 / Linux Kernel / 5.15 이상 5.15.216 미만 / 5.15.216 이상
+CVE-2026-74580 / Linux Kernel / 6.1 이상 6.1.183 미만 / 6.1.183 이상
+CVE-2026-74580 / Linux Kernel / 6.6 이상 6.6.152 미만 / 6.6.152 이상
+CVE-2026-74580 / Linux Kernel / 6.12 이상 6.12.104 미만 / 6.12.104 이상
+CVE-2026-74580 / Linux Kernel / 6.18 이상 6.18.45 미만 / 6.18.45 이상
+CVE-2026-74580 / Linux Kernel / 7.1 이상 7.1.9 미만 / 7.1.9 이상
+CVE-2026-74580 / Linux Kernel / 7.2 미만 / 7.2 이상
+CVE-2026-89633 / Linux Kernel / 2.6.12 이상 6.6.160 미만 / 6.6.160 이상
+CVE-2026-89633 / Linux Kernel / 6.12 이상 6.12.113 미만 / 6.12.113 이상
+CVE-2026-89633 / Linux Kernel / 6.18 이상 6.18.51 미만 / 6.18.51 이상
+CVE-2026-89633 / Linux Kernel / 7.2 이상 7.2.4 미만 / 7.2.4 이상
+CVE-2026-89633 / Linux Kernel / 7.3 미만 / 7.3 이상
+CVE-2026-98232 / Linux Kernel / 6.5 이상 6.6.158 미만 / 6.6.158 이상
+CVE-2026-98232 / Linux Kernel / 6.12 이상 6.12.112 미만 / 6.12.112 이상
+CVE-2026-98232 / Linux Kernel / 6.18 이상 6.18.54 미만 / 6.18.54 이상
+CVE-2026-98232 / Linux Kernel / 7.2 이상 7.2.8 미만 / 7.2.8 이상
+CVE-2026-98232 / Linux Kernel / 7.3 미만 / 7.3 이상
+CVE-2026-99083 / Linux Kernel / 5.15.145 이상 5.15.224 미만 / 5.15.224 이상
+CVE-2026-99083 / Linux Kernel / 6.1.40 이상 6.1.191 미만 / 6.1.191 이상
+CVE-2026-99083 / Linux Kernel / 6.5 이상 6.6.160 미만 / 6.6.160 이상
+CVE-2026-99083 / Linux Kernel / 6.12 이상 6.12.114 미만 / 6.12.114 이상
+CVE-2026-99083 / Linux Kernel / 6.18 이상 6.18.58 미만 / 6.18.58 이상
+CVE-2026-99083 / Linux Kernel / 7.2 이상 7.2.12 미만 / 7.2.12 이상
+CVE-2026-99083 / Linux Kernel / 7.3 미만 / 7.3 이상
+CVE-2026-99999 / Linux Kernel / 2.6.27 이상 5.10.272 미만 / 5.10.272 이상
+CVE-2026-99999 / Linux Kernel / 5.15 이상 5.15.223 미만 / 5.15.223 이상
+CVE-2026-99999 / Linux Kernel / 6.1 이상 6.1.190 미만 / 6.1.190 이상
+CVE-2026-99999 / Linux Kernel / 6.6 이상 6.6.159 미만 / 6.6.159 이상
+CVE-2026-99999 / Linux Kernel / 6.12 이상 6.12.113 미만 / 6.12.113 이상
+CVE-2026-99999 / Linux Kernel / 6.18 이상 6.18.57 미만 / 6.18.57 이상
+CVE-2026-99999 / Linux Kernel / 7.2 이상 7.2.11 미만 / 7.2.11 이상
+CVE-2026-99999 / Linux Kernel / 7.3 미만 / 7.3 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[6]
+
+□ 참고사이트
+[1] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-53360.dyad
+[2] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-74580.dyad
+[3] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-89633.dyad
+[4] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-98232.dyad
+[5] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-99083.dyad
+[6] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-99999.dyad
+[7] https://nvd.nist.gov/vuln/detail/CVE-2026-53360
+[8] https://nvd.nist.gov/vuln/detail/CVE-2026-74580
+[9] https://nvd.nist.gov/vuln/detail/CVE-2026-89633
+[10] https://nvd.nist.gov/vuln/detail/CVE-2026-98232
+[11] https://nvd.nist.gov/vuln/detail/CVE-2026-99083
+[12] https://nvd.nist.gov/vuln/detail/CVE-2026-99999
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
