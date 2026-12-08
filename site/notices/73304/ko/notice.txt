@@ -1,0 +1,28 @@
+제목:
+Microsoft 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "Microsoft 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o Microsoft社는 자사 제품에서 발생하는 취약점에 대한 완화 방안 발표 [1][2]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 완화 방안 적용 권고
+
+□ 설명
+o Microsoft Exchange Server Subscription Edition RTM에서 발생하는 Cross-site Scripting 취약점(CVE-2026-145693) [1][2][3]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-145693 / Microsoft Exchange Server Subscription Edition RTM / 모든 버전 / 완화 방안 적용
+※ 하단의 참고 사이트를 확인하여 완화 방안 적용 [1][2]
+
+□ 참고사이트
+[1] https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693
+[2] https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
+[3] https://nvd.nist.gov/vuln/detail/CVE-2026-145693
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터

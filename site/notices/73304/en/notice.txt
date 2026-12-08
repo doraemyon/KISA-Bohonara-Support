@@ -1,0 +1,28 @@
+Title:
+Microsoft Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Microsoft Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o Microsoft announces mitigation measures for vulnerabilities in its products [1][2]
+o Users running affected versions are advised to apply mitigations according to the workaround.
+
+□ Description
+o Cross-Site Scripting Vulnerability in Microsoft Exchange Server Subscription Edition RTM (CVE-2026-145693) [1][2][3]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-145693 / Microsoft Exchange Server Subscription Edition RTM / All versions / Apply Mitigation Measures
+※ Apply mitigation measures by referring to the sites listed below. [1][2]
+
+□ Reference sites
+[1] https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693
+[2] https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
+[3] https://nvd.nist.gov/vuln/detail/CVE-2026-145693
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber Complaint Center: 118 (no area code)
+
+□ Written by: Vulnerability Management Center, Digital Threat Response Headquarters
