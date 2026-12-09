@@ -1,0 +1,58 @@
+제목:
+SAP 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "SAP 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o SAP社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[11]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o SAP NetWeaver Application Server ABAP and ABAP Platform (Internet Communication Manager)에서 발생하는 Missing Authorization 취약점(CVE-2026-89109) [1][2][12]
+o SAP NetWeaver (CommonCryptoLib)에서 발생하는 Integer Underflow (Wrap or Wraparound) 취약점(CVE-2026-109792) [1][3][4][5][6][13]
+o SAP Web Dispatcher (SAP Extended Passport (EPP) Processing)에서 발생하는 Classic Buffer Overflow 취약점(CVE-2026-120161) [1][7][14]
+o SAP Gateway에서 발생하는 Out-of-bounds Read 취약점(CVE-2026-120162) [1][8][15]
+o SAP HANA (network protocol handler)에서 발생하는 Code Injection 취약점(CVE-2026-120172) [1][9][16]
+o SAP Extended Passport (EPP) Processing에서 발생하는 Out-of-bounds Read 취약점(CVE-2026-120174) [1][10][17]
+o SAP NetWeaver (Message Server)에서 발생하는 Exposure of Sensitive System Information to an Unauthorized Control Sphere 취약점(CVE-2026-120179) [1][11][18]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-89109 / SAP NetWeaver Application Server ABAP and ABAP Platform (Internet Communication Manager) / SAP_BASIS 700, SAP_BASIS 701, SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750, SAP_BASIS 751, SAP_BASIS 752, SAP_BASIS 753, SAP_BASIS 754, SAP_BASIS 755, SAP_BASIS 756, SAP_BASIS 757, SAP_BASIS 758, SAP_BASIS 816 / 별도 보안 패치 제공
+CVE-2026-109792 / SAP NetWeaver (CommonCryptoLib) / KRNL64NUC 7.22, 7.22EXT, KRNL64UC 7.22, 7.22EXT, 7.53, 8.04, WEBDISP 7.22_EXT, 7.53, 7.54, 7.77, 7.93, 9.16, CONTSERV 7.53, 7.54, CRYPTOLIB 8, KERNEL 7.22, 7.53, 7.54, 7.77, 7.93, 8.04, 9.16, 9.20, 9.21 / 별도 보안 패치 제공
+CVE-2026-109792 / SAP IQ / SAP_IQ_CORE SP05 16.1, SP00 16.2 / 별도 보안 패치 제공
+CVE-2026-109792 / SAP SQL Anywhere / SYBASE_SQL_ANYWHERE_SERVER 17.0 / 별도 보안 패치 제공
+CVE-2026-109792 / SAP HANA and SAP HANA Cloud / HDB 2.00, 4.0 / 별도 보안 패치 제공
+CVE-2026-120161 / SAP Web Dispatcher (SAP Extended Passport (EPP) Processing) / HDB 2.00, WEBDISP 7.22_EXT, 7.53, 7.54, 7.77, 7.93, XS_ADVANCED_RUNTIME 1.00, SAP_EXTENDED_APP_SERVICES 1, CONTSERV 7.53, 7.54 / 별도 보안 패치 제공
+CVE-2026-120162 / SAP Gateway / KRNL64NUC 7.22, 7.22EXT, KRNL64UC 7.22, 7.22EXT, 7.53, 8.04, KERNEL 7.22, 7.53, 7.54, 7.77, 7.93, 8.04, 9.16, 9.20, 9.21 / 별도 보안 패치 제공
+CVE-2026-120172 / SAP HANA (network protocol handler) / HDB 2.00 / 별도 보안 패치 제공
+CVE-2026-120174 / SAP Extended Passport (EPP) Processing / KRNL64NUC 7.22, 7.22EXT, KRNL64UC 7.22, 7.22EXT, 7.53, WEBDISP 7.22_EXT, 7.53, 7.54, 7.77, 7.93, 9.16, XS_ADVANCED_RUNTIME 1.00, KERNEL 7.22, 7.53, 7.54, 7.77, 7.93, 9.16, 9.19, 9.20, 9.21 / 별도 보안 패치 제공
+CVE-2026-120179 / SAP NetWeaver (Message Server) / KRNL64NUC 7.22, 7.22EXT, KRNL64UC 7.22, 7.22EXT, 7.53, 8.04, KERNEL 7.22, 7.53, 7.54, 7.77, 7.93, 8.04, 9.16, 9.20, 9.21 / 별도 보안 패치 제공
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[11]
+
+□ 참고사이트
+[1] https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html
+[2] https://me.sap.com/notes/3801685
+[3] https://me.sap.com/notes/3769768
+[4] https://me.sap.com/notes/3859202
+[5] https://me.sap.com/notes/3859176
+[6] https://me.sap.com/notes/3859058
+[7] https://me.sap.com/notes/3808549
+[8] https://me.sap.com/notes/3809047
+[9] https://me.sap.com/notes/3804938
+[10] https://me.sap.com/notes/3805394
+[11] https://me.sap.com/notes/3830809
+[12] https://nvd.nist.gov/vuln/detail/CVE-2026-89109
+[13] https://nvd.nist.gov/vuln/detail/CVE-2026-109792
+[14] https://nvd.nist.gov/vuln/detail/CVE-2026-120161
+[15] https://nvd.nist.gov/vuln/detail/CVE-2026-120162
+[16] https://nvd.nist.gov/vuln/detail/CVE-2026-120172
+[17] https://nvd.nist.gov/vuln/detail/CVE-2026-120174
+[18] https://nvd.nist.gov/vuln/detail/CVE-2026-120179
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
