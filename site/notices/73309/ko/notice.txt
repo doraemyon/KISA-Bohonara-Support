@@ -1,0 +1,60 @@
+제목:
+TeamViewer 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "TeamViewer 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o TeamViewer社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o TeamViewer Full Client, Host, Quick Support, Portable, Windows ARM Client, Assist AR (Pilot), Assist AR Smartglasses, Android TeamViewerSDK에서 발생하는 원격 코드 실행 취약점(CVE-2026-125690) [1][2]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-125690 / Full Client (Windows, Linux, macOS) / 15.84.7 미만 / 15.84.7 이상
+CVE-2026-125690 / Host (Windows, Linux, macOS) / 15.84.7 미만 / 15.84.7 이상
+CVE-2026-125690 / Quick Support (Windows, Linux, macOS) / 15.84.7 미만 / 15.84.7 이상
+CVE-2026-125690 / Portable (Windows) / 15.84.7 미만 / 15.84.7 이상
+CVE-2026-125690 / Windows ARM Client / 15.84.7 미만 / 15.84.7 이상
+CVE-2026-125690 / Quick Support (Android) / 15.84.325 미만 / 15.84.325 이상
+CVE-2026-125690 / Quick Support (iOS) / 15.84.419 미만 / 15.84.419 이상
+CVE-2026-125690 / Host (Android) / 15.84.326 미만 / 15.84.326 이상
+CVE-2026-125690 / Assist AR (Pilot) (Android) / 15.84.322 미만 / 15.84.322 이상
+CVE-2026-125690 / Assist AR (Pilot) (iOS) / 15.84.425 미만 / 15.84.425 이상
+CVE-2026-125690 / Assist AR Smartglasses (Android) / 15.84.317 미만 / 15.84.317 이상
+CVE-2026-125690 / Android TeamViewerSDK / 15.84.316 미만 / 15.84.316 이상
+CVE-2026-125690 / Full Client v15.64 (Windows 7 & 8) / 15.64.0 이상 15.64.12 미만 / 15.64.12 이상
+CVE-2026-125690 / Host v15.64 (Windows 7 & 8) / 15.64.0 이상 15.64.12 미만 / 15.64.12 이상
+CVE-2026-125690 / Quick Support v15.64 (Windows 7 & 8) / 15.64.0 이상 15.64.12 미만 / 15.64.12 이상
+CVE-2026-125690 / Portable v15.64 (Windows 7 & 8) / 15.64.0 이상 15.64.12 미만 / 15.64.12 이상
+CVE-2026-125690 / Full Client v14.7 (Windows) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Full Client v14.7 (Linux) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Full Client v14.7 (macOS) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Quick Support v14.7 (Windows) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Quick Support v14.7 (Linux) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Quick Support v14.7 (macOS) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Host v14.7 (Windows) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Host v14.7 (Linux) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Host v14.7 (macOS) / 14.7.0 이상 14.7.48883 미만 / 14.7.48883 이상
+CVE-2026-125690 / Full Client v13.2 (Windows) / 13.2.0 이상 13.2.36233 미만 / 13.2.36233 이상
+CVE-2026-125690 / Full Client v13.2 (Linux) / 13.2.0 이상 13.2.154025 미만 / 13.2.154025 이상
+CVE-2026-125690 / Full Client v13.2 (macOS) / 13.2.0 이상 13.2.154024 미만 / 13.2.154024 이상
+CVE-2026-125690 / Quick Support v13.2 (Windows) / 13.2.0 이상 13.2.36233 미만 / 13.2.36233 이상
+CVE-2026-125690 / Quick Support v13.2 (Linux) / 13.2.0 이상 13.2.154025 미만 / 13.2.154025 이상
+CVE-2026-125690 / Quick Support v13.2 (macOS) / 13.2.0 이상 13.2.154024 미만 / 13.2.154024 이상
+CVE-2026-125690 / Host v13.2 (Windows) / 13.2.0 이상 13.2.36233 미만 / 13.2.36233 이상
+CVE-2026-125690 / Host v13.2 (Linux) / 13.2.0 이상 13.2.154025 미만 / 13.2.154025 이상
+CVE-2026-125690 / Host v13.2 (macOS) / 13.2.0 이상 13.2.154024 미만 / 13.2.154024 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]
+
+□ 참고사이트
+[1] https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+[2] https://nvd.nist.gov/vuln/detail/CVE-2026-125690
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
