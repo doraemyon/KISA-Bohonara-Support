@@ -1,0 +1,45 @@
+Title:
+Linux Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Linux Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o The Linux Foundation announces security updates that address vulnerabilities in its products. [1]~[3]
+o Users using the affected version are advised to update to the latest version as per the resolution.
+
+□ Description
+o Expired Pointer Dereference vulnerability in Linux kernel (CVE-2026-139219) [1][4]
+o Improper Verification of Cryptographic Signature vulnerability in Linux kernel (CVE-2026-143151) [2][5]
+o Multiple Binds to the Same Port vulnerability in Linux kernel (CVE-2026-143532) [3][6]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-139219 / Linux Kernel / 2.6.12 or later and below 6.1.193 / 6.1.193 or later
+CVE-2026-139219 / Linux Kernel / 6.6 or later and below 6.6.163 / 6.6.163 or later
+CVE-2026-139219 / Linux Kernel / 6.12 or later and below 6.12.119 / 6.12.119 or later
+CVE-2026-139219 / Linux Kernel / 6.18 or later and below 6.18.65 / 6.18.65 or later
+CVE-2026-139219 / Linux Kernel / 7.3 or later and below 7.3.6 / 7.3.6 or later
+CVE-2026-143151 / Linux Kernel / 6.7 or later and below 6.12.120 / 6.12.120 or later
+CVE-2026-143151 / Linux Kernel / 6.18 or later and below 6.18.66 / 6.18.66 or later
+CVE-2026-143151 / Linux Kernel / 7.3 or later and below 7.3.7 / 7.3.7 or later
+CVE-2026-143532 / Linux Kernel / 4.11 or later and below 6.1.194 / 6.1.194 or later
+CVE-2026-143532 / Linux Kernel / 6.6 or later and below 6.6.164 / 6.6.164 or later
+CVE-2026-143532 / Linux Kernel / 6.12 or later and below 6.12.121 / 6.12.121 or later
+CVE-2026-143532 / Linux Kernel / 6.18 or later and below 6.18.67 / 6.18.67 or later
+CVE-2026-143532 / Linux Kernel / 7.3 or later and below 7.3.8 / 7.3.8 or later
+※ Check the reference site below to perform updates [1]~[3]
+
+□ Reference sites
+[1] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-139219.dyad
+[2] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-143151.dyad
+[3] https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-143532.dyad
+[4] https://nvd.nist.gov/vuln/detail/CVE-2026-139219
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-143151
+[6] https://nvd.nist.gov/vuln/detail/CVE-2026-143532
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber ​​Complaint Center: 118 without area code
+
+□ Written by: Digital Threat Response Headquarters Vulnerability Management Center
