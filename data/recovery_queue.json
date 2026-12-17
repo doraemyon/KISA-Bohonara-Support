@@ -1,6 +1,11 @@
 {
   "notices": [
     {
+      "notice_id": "73331",
+      "title": "Cisco 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331"
+    },
+    {
       "notice_id": "73328",
       "title": "IIS NET 취약점 보안점검 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328"
