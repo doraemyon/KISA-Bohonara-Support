@@ -1,0 +1,125 @@
+제목:
+Apache 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "Apache 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o Apache 재단은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[17]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o Apache Tomcat에서 발생하는 Key Exchange without Entity Authentication 취약점(CVE-2026-133325) [1][18]
+o Apache Tomcat에서 발생하는 Improper Synchronization 취약점(CVE-2026-136989) [2][19]
+o Apache Tomcat에서 발생하는 HTTP Request/Response Smuggling 취약점(CVE-2026-135329) [3][20]
+o Apache Tomcat에서 발생하는 Missing Release of Memory after Effective Lifetime 취약점(CVE-2026-137115) [4][21]
+o Apache Tomcat에서 발생하는 Improper Enforcement of Message Integrity During Transmission in a Communication Channel 취약점(CVE-2026-140028) [5][22]
+o Apache Tomcat에서 발생하는 Buffer Under-read 취약점(CVE-2026-135281) [6][23]
+o Apache Tomcat에서 발생하는 Uncontrolled Resource Consumption 취약점(CVE-2026-135103) [7][24]
+o Apache Tomcat에서 발생하는 Missing Release of Memory after Effective Lifetime 취약점(CVE-2026-137918) [8][25]
+o Apache Tomcat에서 발생하는 Missing Release of Memory after Effective Lifetime 취약점(CVE-2026-133868) [9][26]
+o Apache Tomcat에서 발생하는 Missing Release of Resource after Effective Lifetime 취약점(CVE-2026-132614) [10][27]
+o Apache Tomcat에서 발생하는 Improper Input Validation 취약점(CVE-2026-94232) [11][28]
+o Apache Tomcat에서 발생하는 Authentication Bypass Using an Alternate Path or Channel 취약점(CVE-2026-138046) [12][29]
+o Apache Tomcat에서 발생하는 HTTP Request/Response Smuggling 취약점(CVE-2026-136767) [13][30]
+o Apache Tomcat에서 발생하는 Incorrect Implementation of Authentication Algorithm 취약점(CVE-2026-135902) [14][31]
+o Apache Tomcat에서 발생하는 Improper Neutralization of Whitespace 취약점(CVE-2026-118580) [15][32]
+o Apache Tomcat에서 발생하는 Insertion of Sensitive Information into Externally-Accessible File or Directory 취약점(CVE-2026-136450) [16][33]
+o Apache Tomcat에서 발생하는 Inefficient Algorithmic Complexity 취약점(CVE-2026-137599) [17][34]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-133325 / Apache Tomcat / 11.0.28 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-133325 / Apache Tomcat / 10.1.62 / 10.1.63 이상
+CVE-2026-133325 / Apache Tomcat / 9.0.124 / 9.0.125 이상
+CVE-2026-136989 / Apache Tomcat / 11.0.0-M23 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-136989 / Apache Tomcat / 10.1.27 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-136989 / Apache Tomcat / 9.0.92 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-135329 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-135329 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-135329 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-137115 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-137115 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-137115 / Apache Tomcat / 9.0.0.M22 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-140028 / Apache Tomcat / 11.0.28 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-140028 / Apache Tomcat / 10.1.62 / 10.1.63 이상
+CVE-2026-140028 / Apache Tomcat / 9.0.124 / 9.0.125 이상
+CVE-2026-135281 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-135281 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-135281 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-135103 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-135103 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-135103 / Apache Tomcat / 9.0.20 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-137918 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-137918 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-137918 / Apache Tomcat / 9.0.0.M14 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-133868 / Apache Tomcat / 11.0.0-M26 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-133868 / Apache Tomcat / 10.1.30 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-133868 / Apache Tomcat / 9.0.95 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-132614 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-132614 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-132614 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-94232 / Apache Tomcat / 11.0.25 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-94232 / Apache Tomcat / 10.1.58 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-94232 / Apache Tomcat / 9.0.121 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-138046 / Apache Tomcat / 11.0.1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-138046 / Apache Tomcat / 10.1.32 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-138046 / Apache Tomcat / 9.0.97 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-136767 / Apache Tomcat / 11.0.0-M20 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-136767 / Apache Tomcat / 10.1.24 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-136767 / Apache Tomcat / 9.0.89 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-135902 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-135902 / Apache Tomcat / 10.1.0-M5 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-135902 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-118580 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-118580 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-118580 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-136450 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-136450 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-136450 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+CVE-2026-137599 / Apache Tomcat / 11.0.0-M1 이상 11.0.30 미만 / 11.0.30 이상
+CVE-2026-137599 / Apache Tomcat / 10.1.0-M1 이상 10.1.63 미만 / 10.1.63 이상
+CVE-2026-137599 / Apache Tomcat / 9.0.0.M1 이상 9.0.125 미만 / 9.0.125 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[17]
+
+□ 참고사이트
+[1] https://lists.apache.org/thread/b53dmjwf81667pw1r27zxx8s6hw71bdn
+[2] https://lists.apache.org/thread/gwthv2l8fj3k6d47nxyyqvpsscstxhch
+[3] https://lists.apache.org/thread/hlkg9dzkl2vj8tjlcm7c61bykpfk77r2
+[4] https://lists.apache.org/thread/bjbjxfxwvkmxo5x6yctn3234x6bnkwpk
+[5] https://lists.apache.org/thread/qgqsmm0hrdg9mlz15mw934r7db201py8
+[6] https://lists.apache.org/thread/y54j4rdgj7gknsz5jh8r9kkjc758vyqd
+[7] https://lists.apache.org/thread/m3zfvg73h3s9sofy50mgzrm7kk0jtyld
+[8] https://lists.apache.org/thread/7tz0h068kck2brfmjf8zlhwcxnoyp16y
+[9] https://lists.apache.org/thread/ds5j824dswo71f7cqcwjy9ydrtd4hc02
+[10] https://lists.apache.org/thread/fxp0qgv78d2ww3xj7l9ynjjycycx7s0y
+[11] https://lists.apache.org/thread/w09fr7bl10hbmd08x0vw5xhvcn3y5khg
+[12] https://lists.apache.org/thread/rmkwp7pmbqxsl9ocp031g36c4f2ktnvw
+[13] https://lists.apache.org/thread/wdnj1fkyhhsocj5y1723xfskk0o39qyo
+[14] https://lists.apache.org/thread/towho7hhzlo7r3k758jt3cdvwm1h4r7p
+[15] https://lists.apache.org/thread/xbrmv3lpwjkc3tfyvr7b22zqztxnpfz6
+[16] https://lists.apache.org/thread/hort7k4p3bmcg8c9tdrt946pcv9mt53c
+[17] https://lists.apache.org/thread/9sxgll3gpmxs94dt11cznt8vl9n7wbt4
+[18] https://nvd.nist.gov/vuln/detail/CVE-2026-133325
+[19] https://nvd.nist.gov/vuln/detail/CVE-2026-136989
+[20] https://nvd.nist.gov/vuln/detail/CVE-2026-135329
+[21] https://nvd.nist.gov/vuln/detail/CVE-2026-137115
+[22] https://nvd.nist.gov/vuln/detail/CVE-2026-140028
+[23] https://nvd.nist.gov/vuln/detail/CVE-2026-135281
+[24] https://nvd.nist.gov/vuln/detail/CVE-2026-135103
+[25] https://nvd.nist.gov/vuln/detail/CVE-2026-137918
+[26] https://nvd.nist.gov/vuln/detail/CVE-2026-133868
+[27] https://nvd.nist.gov/vuln/detail/CVE-2026-132614
+[28] https://nvd.nist.gov/vuln/detail/CVE-2026-94232
+[29] https://nvd.nist.gov/vuln/detail/CVE-2026-138046
+[30] https://nvd.nist.gov/vuln/detail/CVE-2026-136767
+[31] https://nvd.nist.gov/vuln/detail/CVE-2026-135902
+[32] https://nvd.nist.gov/vuln/detail/CVE-2026-118580
+[33] https://nvd.nist.gov/vuln/detail/CVE-2026-136450
+[34] https://nvd.nist.gov/vuln/detail/CVE-2026-137599
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
