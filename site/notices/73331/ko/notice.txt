@@ -1,0 +1,54 @@
+제목:
+Cisco 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "Cisco 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o Cisco社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]~[3]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o Cisco Secure Firewall Adaptive Security Appliance(ASA), Secure Firewall Threat Defense(FTD)에서 발생하는 Heap-based Buffer Overflow 취약점(CVE-2026-131524) [1][2][4]
+o Cisco Secure Firewall Adaptive Security Appliance(ASA), Secure Firewall Threat Defense(FTD)에서 발생하는 Improper Restriction of Security Token Assignment 취약점(CVE-2026-131525) [3][5]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-131524 / Secure Firewall ASA / 9.16 이하 (9.16.4.103 미만) / 9.16.4.103
+CVE-2026-131524 / Secure Firewall ASA / 9.18 (9.18.4.94 미만, 9.18.4.135) / 9.18.4.94
+CVE-2026-131524 / Secure Firewall ASA / 9.20 (9.20.4.49 미만, 9.20.4.235) / 9.20.4.49
+CVE-2026-131524 / Secure Firewall ASA / 9.22 (9.22.3.26 미만, 9.22.3.191) / 9.22.3.26
+CVE-2026-131524 / Secure Firewall ASA / 9.23 (9.23.1.47 미만, 9.23.1.195, 9.23.1.211) / 9.23.1.47
+CVE-2026-131524 / Secure Firewall ASA / 9.24 (9.24.1.26 미만, 9.24.1.155, 9.24.1.221) / 9.24.1.26
+CVE-2026-131524 / Secure Firewall FTD / 7.0 이하 (7.0.10 미만) / 7.0.10
+CVE-2026-131524 / Secure Firewall FTD / 7.2 (7.2.12 미만) / 7.2.12
+CVE-2026-131524 / Secure Firewall FTD / 7.4 (7.4.8 미만) / 7.4.8
+CVE-2026-131524 / Secure Firewall FTD / 7.6 (7.6.6 미만) / 7.6.6
+CVE-2026-131524 / Secure Firewall FTD / 7.7 (7.7.13 미만) / 7.7.13
+CVE-2026-131524 / Secure Firewall FTD / 10.0 (10.0.2 미만) / 10.0.2
+CVE-2026-131525 / Secure Firewall ASA / 9.18 이하 / 해결 버전으로 마이그레이션
+CVE-2026-131525 / Secure Firewall ASA / 9.20 (9.20.4.54 미만) / 9.20.4.54
+CVE-2026-131525 / Secure Firewall ASA / 9.22 (9.22.3.50 미만) / 9.22.3.50
+CVE-2026-131525 / Secure Firewall ASA / 9.23 / 해결 버전으로 마이그레이션
+CVE-2026-131525 / Secure Firewall ASA / 9.24 (9.24.10.3 미만) / 9.24.10.3
+CVE-2026-131525 / Secure Firewall FTD / 7.2 이하 / 해결 버전으로 마이그레이션
+CVE-2026-131525 / Secure Firewall FTD / 7.4 / 7.4.12-HZ-3 Hot Fix, 7.4.13
+CVE-2026-131525 / Secure Firewall FTD / 7.6 / 7.6.10-ES-1 Hot Fix, 7.6.11
+CVE-2026-131525 / Secure Firewall FTD / 7.7 / 해결 버전으로 마이그레이션
+CVE-2026-131525 / Secure Firewall FTD / 10.0 / 해결 버전으로 마이그레이션
+CVE-2026-131525 / Secure Firewall FTD (200 Series) / 10.1 / 10.1.1-F-2 Hot Fix
+CVE-2026-131525 / Secure Firewall FTD (200 Series 외) / 10.1 / 10.1.1-E-1 Hot Fix
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]~[3]
+
+□ 참고사이트
+[1] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+[2] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN
+[3] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+[4] https://nvd.nist.gov/vuln/detail/CVE-2026-131524
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-131525
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터

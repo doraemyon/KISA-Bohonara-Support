@@ -1,0 +1,54 @@
+Title:
+Cisco Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Cisco Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o Cisco announces security update that addresses vulnerabilities in its products [1]~[3]
+o Users using the affected version are advised to update to the latest version as per the resolution.
+
+□ Description
+o Heap-based Buffer Overflow vulnerability occurring in Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)(CVE-2026-131524) [1][2][4]
+o Improper Restriction of Security Token Assignment vulnerability in Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)(CVE-2026-131525) [3][5]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-131524 / Secure Firewall ASA / 9.16 below (9.16.4.103 under) / 9.16.4.103
+CVE-2026-131524 / Secure Firewall ASA / 9.18 (9.18.4.94 under, 9.18.4.135) / 9.18.4.94
+CVE-2026-131524 / Secure Firewall ASA / 9.20 (9.20.4.49 under, 9.20.4.235) / 9.20.4.49
+CVE-2026-131524 / Secure Firewall ASA / 9.22 (9.22.3.26 under, 9.22.3.191) / 9.22.3.26
+CVE-2026-131524 / Secure Firewall ASA / 9.23 (9.23.1.47 under, 9.23.1.195, 9.23.1.211) / 9.23.1.47
+CVE-2026-131524 / Secure Firewall ASA / 9.24 (9.24.1.26 under, 9.24.1.155, 9.24.1.221) / 9.24.1.26
+CVE-2026-131524 / Secure Firewall FTD / 7.0 below (7.0.10 under) / 7.0.10
+CVE-2026-131524 / Secure Firewall FTD / 7.2 (7.2.12 under) / 7.2.12
+CVE-2026-131524 / Secure Firewall FTD / 7.4 (7.4.8 under) / 7.4.8
+CVE-2026-131524 / Secure Firewall FTD / 7.6 (7.6.6 under) / 7.6.6
+CVE-2026-131524 / Secure Firewall FTD / 7.7 (7.7.13 under) / 7.7.13
+CVE-2026-131524 / Secure Firewall FTD / 10.0 (10.0.2 under) / 10.0.2
+CVE-2026-131525 / Secure Firewall ASA / 9.18 or earlier / Migrate to resolved version
+CVE-2026-131525 / Secure Firewall ASA / 9.20 (9.20.4.54 under) / 9.20.4.54
+CVE-2026-131525 / Secure Firewall ASA / 9.22 (9.22.3.50 under) / 9.22.3.50
+CVE-2026-131525 / Secure Firewall ASA / 9.23 / Migrate to resolved version
+CVE-2026-131525 / Secure Firewall ASA / 9.24 (9.24.10.3 under) / 9.24.10.3
+CVE-2026-131525 / Secure Firewall FTD / 7.2 or earlier / Migrate to resolved version
+CVE-2026-131525 / Secure Firewall FTD / 7.4 / 7.4.12-HZ-3 Hot Fix, 7.4.13
+CVE-2026-131525 / Secure Firewall FTD / 7.6 / 7.6.10-ES-1 Hot Fix, 7.6.11
+CVE-2026-131525 / Secure Firewall FTD / 7.7 / Migrate to resolved version
+CVE-2026-131525 / Secure Firewall FTD / 10.0 / Migrate to resolved version
+CVE-2026-131525 / Secure Firewall FTD (200 Series) / 10.1 / 10.1.1-F-2 Hot Fix
+CVE-2026-131525 / Secure Firewall FTD (200 Series, etc.) / 10.1 / 10.1.1-E-1 Hot Fix
+※ Check the reference site below to perform updates [1]~[3]
+
+□ Reference sites
+[1] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+[2] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN
+[3] https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+[4] https://nvd.nist.gov/vuln/detail/CVE-2026-131524
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-131525
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber ​​Complaint Center: 118 without area code
+
+□ Written by: Digital Threat Response Headquarters Vulnerability Management Center
