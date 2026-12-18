@@ -1,0 +1,66 @@
+제목:
+PHP 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "PHP 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o The PHP Group은 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o PHP에서 발생하는 Improper Encoding or Escaping of Output, SQL Injection 취약점(CVE-2026-151070) [1][2]
+o PHP에서 발생하는 Unintended Reentrant Invocation of Non-reentrant Code Via Nested Calls, Use After Free 취약점(CVE-2026-151113) [1][3]
+o PHP에서 발생하는 Improper Cleanup on Thrown Exception, Use After Free 취약점(CVE-2026-150630) [1][4]
+o PHP에서 발생하는 Incomplete Cleanup, Expired Pointer Dereference 취약점(CVE-2026-150691) [1][5]
+o PHP에서 발생하는 OS Command Injection 취약점(CVE-2026-128988) [1][6]
+o PHP에서 발생하는 Incomplete Cleanup, Infinite Loop 취약점(CVE-2026-150185) [1][7]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-151070 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-151070 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-151070 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-151070 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-151070 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+CVE-2026-151113 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-151113 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-151113 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-151113 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-151113 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+CVE-2026-150630 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-150630 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-150630 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-150630 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-150630 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+CVE-2026-150691 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-150691 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-150691 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-150691 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-150691 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+CVE-2026-128988 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-128988 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-128988 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-128988 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-128988 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+CVE-2026-150185 / PHP 8.2 / 8.2.37 미만 / 8.2.37 이상
+CVE-2026-150185 / PHP 8.3 / 8.3.38 미만 / 8.3.38 이상
+CVE-2026-150185 / PHP 8.4 / 8.4.29 미만 / 8.4.29 이상
+CVE-2026-150185 / PHP 8.5 / 8.5.14 미만 / 8.5.14 이상
+CVE-2026-150185 / PHP 8.6 / 8.6.1 미만 / 8.6.1 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]
+
+□ 참고사이트
+[1] https://www.php.net/archive/2026.php#2026-12-17-1
+[2] https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph
+[3] https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q
+[4] https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r
+[5] https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m
+[6] https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp
+[7] https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
