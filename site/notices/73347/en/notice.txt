@@ -1,0 +1,27 @@
+Title:
+Webmin Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Webmin Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o The Webmin development team has released a security update to address vulnerabilities in its product. [1]
+o Users running an affected version are advised to update to the latest version according to the workaround.
+
+□ Description
+o Improper Authentication Vulnerability in Webmin (CVE-2026-156569) [1][2]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-156569 / Webmin / 2.680 or earlier / 2.690 or later
+※ Perform updates by referring to the sites listed below. [1]
+
+□ Reference sites
+[1] https://github.com/webmin/webmin/commit/c65f8296891ad2b2fa740810a78359edcff68d40
+[2] https://nvd.nist.gov/vuln/detail/CVE-2026-156569
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber Complaint Center: 118 (no area code)
+
+□ Prepared by: Vulnerability Management Center, Digital Threat Response Headquarters
