@@ -1,0 +1,28 @@
+Title:
+Langfuse Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Langfuse Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o ClickHouse announces security update that addresses vulnerabilities in its products [1]
+o Users using the affected version are advised to update to the latest version as per the resolution.
+
+□ Description
+o prototype pollution vulnerability in Langfuse (CVE-2026-160460) [1][2]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-160460 / Langfuse / 3.140.0 or later and 3.227.2 or earlier / 3.227.3 or later
+CVE-2026-160460 / Langfuse / 4.0.0 or later and 4.105.0 or earlier / 4.106.0 or later
+※ Check the reference site below to perform updates [1]
+
+□ Reference sites
+[1] https://github.com/langfuse/langfuse/releases/tag/v4.106.0
+[2] https://nvd.nist.gov/vuln/detail/CVE-2026-160460
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber ​​Complaint Center: 118 without area code
+
+□ Written by: Digital Threat Response Headquarters Vulnerability Management Center

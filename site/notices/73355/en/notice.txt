@@ -1,0 +1,27 @@
+Title:
+Glibc Product Security Update Advisory
+
+Summary:
+We are disseminating today's KISA announcement "Glibc Product Security Update Advisory". We recommend that representatives at each affiliated company using an affected version update, and please reply if you have any specific issues.
+
+Body:
+□ Overview
+o The GNU C Library announces security updates that address vulnerabilities in its products [1]
+o Users using the affected version are advised to update to the latest version as per the resolution.
+
+□ Description
+o Privilege context switching error vulnerability occurring in Glibc (CVE-2026-136270) [1][2]
+
+□ Affected Products and Solutions
+Vulnerability / Product Name / Affected Version / Fixed Version
+CVE-2026-136270 / glibc / 2.2 or later and 2.44 or earlier / 2.45 or later
+※ Check the reference site below to perform updates [1]
+
+□ Reference sites
+[1] https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
+[2] https://nvd.nist.gov/vuln/detail/CVE-2026-136270
+
+□ Questions and inquiries
+o Korea Internet & Security Agency Cyber ​​Complaint Center: 118 without area code
+
+□ Written by: Digital Threat Response Headquarters Vulnerability Management Center

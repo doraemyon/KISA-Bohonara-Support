@@ -1,0 +1,164 @@
+제목:
+UniFi OS 제품 보안 업데이트 권고
+
+요약:
+금일 KISA 공지 "UniFi OS 제품 보안 업데이트 권고" 전파드리오니, 영향 버전을 가용중인 각 관계사 담당자 분들께 업데이트 권고 드리며 특이사항 있으시면 회신 바랍니다.
+
+본문:
+□ 개요
+o Ubiquiti Inc社는 자사 제품에서 발생하는 취약점을 해결한 보안 업데이트 발표 [1]
+o 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트 권고
+
+□ 설명
+o UniFi OS에서 발생하는 External Control of File Name or Path 취약점(CVE-2026-162355) [1][2]
+o UniFi OS에서 발생하는 Missing Authorization 취약점(CVE-2026-162356) [1][3]
+o UniFi OS에서 발생하는 Exposure of Data Element to Wrong Session 취약점(CVE-2026-162357) [1][4]
+o UniFi OS에서 발생하는 Incorrect Ownership Assignment 취약점(CVE-2026-162358) [1][5]
+o UniFi OS에서 발생하는 Missing Authorization 취약점(CVE-2026-162359) [1][6]
+o UniFi OS에서 발생하는 Missing Authorization 취약점(CVE-2026-162360) [1][7]
+o UniFi OS에서 발생하는 Missing Authorization 취약점(CVE-2026-162361) [1][8]
+o UniFi OS에서 발생하는 Incomplete Cleanup 취약점(CVE-2026-162362) [1][9]
+o UniFi OS에서 발생하는 Improper Neutralization of Special Elements used in an SQL Command 취약점(CVE-2026-162363) [1][10]
+o UniFi OS에서 발생하는 Missing Authorization 취약점(CVE-2026-162364) [1][11]
+
+□ 영향을 받는 제품 및 해결 방안
+취약점 / 제품명 / 영향받는 버전 / 해결 버전
+CVE-2026-162355 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162355 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162355 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162356 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162356 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162356 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162357 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162357 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162357 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162357 / Express / 4.0.28 미만 / 4.0.28 이상
+CVE-2026-162358 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162358 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162358 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162359 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162359 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162359 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162360 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162360 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162360 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162361 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162361 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162361 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162362 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162362 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162363 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162363 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162363 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+CVE-2026-162364 / Cloud Keys / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Enterprise Network Video Recorders / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Enterprise Network Attached Storage / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Dream Machines / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Dream Routers / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Dream Wall / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Cloud Gateways / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Enterprise Firewalls / 6.1.13 미만 / 6.1.13 이상
+CVE-2026-162364 / Express 7 / 5.2.18 미만 / 5.2.18 이상
+CVE-2026-162364 / UniFi OS Server / 6.0.27 미만 / 6.0.27 이상
+※ 하단의 참고 사이트를 확인하여 업데이트 수행 [1]
+
+□ 참고사이트
+[1] https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6
+[2] https://nvd.nist.gov/vuln/detail/CVE-2026-162355
+[3] https://nvd.nist.gov/vuln/detail/CVE-2026-162356
+[4] https://nvd.nist.gov/vuln/detail/CVE-2026-162357
+[5] https://nvd.nist.gov/vuln/detail/CVE-2026-162358
+[6] https://nvd.nist.gov/vuln/detail/CVE-2026-162359
+[7] https://nvd.nist.gov/vuln/detail/CVE-2026-162360
+[8] https://nvd.nist.gov/vuln/detail/CVE-2026-162361
+[9] https://nvd.nist.gov/vuln/detail/CVE-2026-162362
+[10] https://nvd.nist.gov/vuln/detail/CVE-2026-162363
+[11] https://nvd.nist.gov/vuln/detail/CVE-2026-162364
+
+□ 문의사항
+o 한국인터넷진흥원 사이버민원센터 : 국번없이 118
+
+□ 작성 : 디지털위협대응본부 취약점관리센터
